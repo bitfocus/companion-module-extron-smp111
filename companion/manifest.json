@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "extron-smp111",
+	"name": "extron-smp111",
+	"shortname": "SMP 111",
+	"description": "Controls the Extron SMP 111 streaming media processor",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-extron-smp111.git",
+	"bugs": "https://github.com/bitfocus/companion-module-extron-smp111/issues",
+	"maintainers": [
+		{
+			"name": "Nigel Brown",
+			"email": "eventreplay@outlook.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Extron",
+	"products": ["SMP 111"],
+	"keywords": ["Stream", "Recording"]
+}
